@@ -31,5 +31,6 @@ devflow-mern/
 │   └── .env                         # VITE_API_URL (ignored in Git)
 ├── screenshots/
 │   ├── dashboard.png
+        task.png
 │   └── code0-review.png
 └── README.md
